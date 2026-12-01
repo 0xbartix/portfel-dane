@@ -580,6 +580,13 @@
   "r1": 5.0,
   "sprzedaz": "2025-12"
  },
+ "COI1230": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/e7a780da-f265-4451-8d8c-96b255770e41.pdf",
+  "marza": 1.5,
+  "oplata": 2.0,
+  "r1": 4.75,
+  "sprzedaz": "2026-12"
+ },
  "DOR0125": {
   "list": "https://www.obligacjeskarbowe.pl/media_files/08020cb1-c285-4b81-a32c-927c4d994b6a.pdf",
   "marza": 0.1,
@@ -957,6 +964,13 @@
   "oplata": 0.7,
   "r1": 4.4,
   "sprzedaz": "2025-12"
+ },
+ "DOR1228": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/ebca757e-ce9a-4366-b60c-ef52e605c244.pdf",
+  "marza": 0.15,
+  "oplata": 0.7,
+  "r1": 4.15,
+  "sprzedaz": "2026-12"
  },
  "EDO0124": {
   "list": "https://www.obligacjeskarbowe.pl/media_files/114c7253-b60d-4aa9-b313-38f9e9bffd5f.pdf",
@@ -2008,6 +2022,13 @@
   "r1": 5.6,
   "sprzedaz": "2025-12"
  },
+ "EDO1236": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/284eb758-8651-4a1c-81f8-a1d45ad526ad.pdf",
+  "marza": 2.0,
+  "oplata": 3.0,
+  "r1": 5.35,
+  "sprzedaz": "2026-12"
+ },
  "OTS0122": {
   "list": "https://www.obligacjeskarbowe.pl/media_files/181b042c-5402-460d-b309-6ac3f428967f.pdf",
   "marza": 0.0,
@@ -2126,6 +2147,13 @@
   "oplata": 99.99,
   "r1": 2.5,
   "sprzedaz": "2025-12"
+ },
+ "OTS0327": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/839ded46-da52-4980-9b24-69c181ff0e11.pdf",
+  "marza": 0.0,
+  "oplata": 99.99,
+  "r1": 2.0,
+  "sprzedaz": "2026-12"
  },
  "OTS0421": {
   "list": "https://www.obligacjeskarbowe.pl/media_files/0417b7c2-4dcb-4971-ace6-c2ca602a531f.pdf",
@@ -3170,6 +3198,13 @@
   "r1": 5.85,
   "sprzedaz": "2025-12"
  },
+ "ROD1238": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/e2aeee0e-9deb-43d1-96b2-390638a335b0.pdf",
+  "marza": 2.5,
+  "oplata": 3.0,
+  "r1": 5.6,
+  "sprzedaz": "2026-12"
+ },
  "ROR0124": {
   "list": "https://www.obligacjeskarbowe.pl/media_files/67c9f563-480e-476c-bab1-190e7e83c53e.pdf",
   "marza": 0.0,
@@ -3547,6 +3582,13 @@
   "oplata": 0.5,
   "r1": 4.25,
   "sprzedaz": "2025-12"
+ },
+ "ROR1227": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/3c13b47f-6cfd-4e40-8012-80169c2e32f7.pdf",
+  "marza": 0.0,
+  "oplata": 0.5,
+  "r1": 4.0,
+  "sprzedaz": "2026-12"
  },
  "ROS0125": {
   "list": "https://www.obligacjeskarbowe.pl/media_files/589cc477-efa1-4d8a-863c-4e9dfab14b99.pdf",
@@ -4213,6 +4255,13 @@
   "r1": 5.2,
   "sprzedaz": "2025-12"
  },
+ "ROS1232": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/a691cbd8-5a82-4919-b4cf-9db662ea26b1.pdf",
+  "marza": 2.0,
+  "oplata": 2.0,
+  "r1": 5.0,
+  "sprzedaz": "2026-12"
+ },
  "TOS0126": {
   "list": "https://www.obligacjeskarbowe.pl/media_files/a1075608-2d68-408e-a399-d1e7380e676e.pdf",
   "marza": 0.0,
@@ -4576,6 +4625,13 @@
   "oplata": 1.0,
   "r1": 4.65,
   "sprzedaz": "2025-12"
+ },
+ "TOS1229": {
+  "list": "https://www.obligacjeskarbowe.pl/media_files/cbabe84d-699d-491f-b93c-17c3bcd2f698.pdf",
+  "marza": 0.0,
+  "oplata": 1.0,
+  "r1": 4.4,
+  "sprzedaz": "2026-12"
  },
  "_brak": [
   "EDO1125",
